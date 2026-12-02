@@ -7,4 +7,116 @@
         <shortDescription>label17ago_1</shortDescription>
         <value>hello</value>
     </labels>
+    <labels>
+        <fullName>ART1_Custom_1</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>ART1_Custom_1</shortDescription>
+        <value>6nov A</value>
+    </labels>
+    <labels>
+        <fullName>ART1_Custom_2</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>ART1_Custom_2</shortDescription>
+        <value>6nov B</value>
+    </labels>
+    <labels>
+        <fullName>PIT_Dev1_Seed_Label_A</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PIT Dev1 seed label A</shortDescription>
+        <value>PIT Dev1 seed label A</value>
+    </labels>
+    <labels>
+        <fullName>PIT_Dev1_Seed_Label_B</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PIT Dev1 seed label B</shortDescription>
+        <value>PIT Dev1 seed bundle B</value>
+    </labels>
+    <labels>
+        <fullName>PIT_Dev1_Seed_Label_C</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PIT Dev1 seed label C</shortDescription>
+        <value>PIT Dev1 seed bundle C</value>
+    </labels>
+    <labels>
+        <fullName>SAMESAME1</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>SAMESAME1</shortDescription>
+        <value>ART1</value>
+    </labels>
+    <labels>
+        <fullName>SAMESAME2</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>SAMESAME2</shortDescription>
+        <value>ART1</value>
+    </labels>
+    <labels>
+        <fullName>X19e_pit_1</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>19e-pit-1</shortDescription>
+        <value>19e-pit-1</value>
+    </labels>
+    <labels>
+        <fullName>X19e_pit_2</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>19e-pit-2</shortDescription>
+        <value>19e-pit-2</value>
+    </labels>
+    <labels>
+        <fullName>X19e_pit_3</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>19e-pit-3</shortDescription>
+        <value>19e-pit-3</value>
+    </labels>
+    <labels>
+        <fullName>X19e_pit_4</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>19e-pit-4</shortDescription>
+        <value>19e-pit-4</value>
+    </labels>
+    <labels>
+        <fullName>X32jul1</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>32jul1</shortDescription>
+        <value>ART2</value>
+    </labels>
+    <labels>
+        <fullName>X32jul2</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>32jul2</shortDescription>
+        <value>ART2too</value>
+    </labels>
+    <labels>
+        <fullName>bar</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>bar</shortDescription>
+        <value>content from ART 2</value>
+    </labels>
+    <labels>
+        <fullName>blob</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>blob</shortDescription>
+        <value>ART1 WITH VISHAL</value>
+    </labels>
+    <labels>
+        <fullName>foo</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>foo</shortDescription>
+        <value>version 2</value>
+    </labels>
 </CustomLabels>
