@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AttendeeLimit</fullName>
+    <inlineHelpText>Introduzca el número máximo de asistentes de citas de servicio que pueden asistir a una cita de servicio de grupo. Este campo es obligatorio si la categoría de cita es grupo.</inlineHelpText>
+    <trackHistory>false</trackHistory>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PIT_Dev1_Seed_Code_Format</fullName>
+    <active>true</active>
+    <description>PIT dev1 seed validation rule</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(PIT_Dev1_Seed_Code__c)), LEN(PIT_Dev1_Seed_Code__c) &lt; 3)</errorConditionFormula>
+    <errorMessage>PIT Dev1 Seed Code must be at least 3 characters when provided.</errorMessage>
+</ValidationRule>

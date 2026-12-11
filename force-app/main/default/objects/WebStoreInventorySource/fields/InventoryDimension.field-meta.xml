@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>InventoryDimension</fullName>
+    <inlineHelpText>El nivel de stock de inventario empleado para determinar la disponibilidad de productos. El valor predeterminado para un nuevo establecimiento es Disponible para pedido.</inlineHelpText>
+</CustomField>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LocationSourceId</fullName>
+    <inlineHelpText>La ubicación predeterminada o grupo de ubicaciones para reservas de inventario.</inlineHelpText>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsApproachingDiscountApplicable</fullName>
+    <inlineHelpText>Notifica a los clientes si su total de carrito se está acercando a un descuento. Para agregar una alerta de descuento que se acerca, establezca un valor de umbral en el calificador de promoción.</inlineHelpText>
+    <trackHistory>false</trackHistory>
+</CustomField>

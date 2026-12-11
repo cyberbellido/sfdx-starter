@@ -15,27 +15,6 @@
         <value>6nov B</value>
     </labels>
     <labels>
-        <fullName>label17ago_1</fullName>
-        <language>es</language>
-        <protected>true</protected>
-        <shortDescription>label17ago_1</shortDescription>
-        <value>hello</value>
-    </labels>
-    <labels>
-        <fullName>ART1_Custom_1</fullName>
-        <language>en_US</language>
-        <protected>true</protected>
-        <shortDescription>ART1_Custom_1</shortDescription>
-        <value>6nov A</value>
-    </labels>
-    <labels>
-        <fullName>ART1_Custom_2</fullName>
-        <language>en_US</language>
-        <protected>true</protected>
-        <shortDescription>ART1_Custom_2</shortDescription>
-        <value>6nov B</value>
-    </labels>
-    <labels>
         <fullName>PIT_Dev1_Seed_Label_A</fullName>
         <language>en_US</language>
         <protected>false</protected>
@@ -132,5 +111,12 @@
         <protected>true</protected>
         <shortDescription>foo</shortDescription>
         <value>version 2</value>
+    </labels>
+    <labels>
+        <fullName>label17ago_1</fullName>
+        <language>es</language>
+        <protected>true</protected>
+        <shortDescription>label17ago_1</shortDescription>
+        <value>hello</value>
     </labels>
 </CustomLabels>

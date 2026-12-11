@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DefaultLanguage</fullName>
+    <inlineHelpText>El idioma que se utiliza cuando el contenido traducido no está disponible. Este valor se configura durante la creación del establecimiento. Si cambia el idioma predeterminado más adelante, también deberá cambiar el idioma predeterminado en Experience Builder para cualquier comunidad asociada.</inlineHelpText>
+</CustomField>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ProductGrouping</fullName>
+    <inlineHelpText>Seleccione cómo se muestran las variaciones de productos y productos principales en los resultados de las búsquedas.</inlineHelpText>
+</CustomField>
